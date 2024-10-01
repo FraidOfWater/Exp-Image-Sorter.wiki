@@ -8,7 +8,7 @@ pillow
 pyinstaller
 
 
-Needed Files (for building): libglib-2.0, libgobject-2.0, libvips-42 and libvips-cpp-42 must be copied from a working copy compiled by the og author. These should be located in the same directory as the build.bat file.
+Needed Files (for building): libglib-2.0, libgobject-2.0, libvips-42 and libvips-cpp-42 must be copied from a working copy compiled by the og author or me. These should be located in the same directory as the build.bat file. (You can only find it from multiview version)
 
 Working build can be found in the dist folder. If you don't want the terminal window, you can switch it off when building by editin the .spec file. Just find "console=True" and set to False. (I haven't actually tested this XD)
 
